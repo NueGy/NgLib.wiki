@@ -3,7 +3,7 @@ C# .Net Standard 2.0 Framework tools, Dev components
 # Menu
 [Releases](https://github.com/NueGy/NgLib/releases) _Liste des versions_
 
-[Roadmap](https://github.com/NueGy/NgLib/milestones)  _Prochaines évolutions majeurs_
+[Roadmap](https://github.com/NueGy/NgLib/milestones)  _Prochaines évolutions majeures_
 
 [Nuget](https://www.nuget.org/packages/Nglib) _Disponible sur Nuget_
 
