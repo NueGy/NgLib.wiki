@@ -1,33 +1,32 @@
-C# .Net Standard 2.0 Framework tools, Dev components
+C# .Net library tools, Dev components, OpenSource
 
-# Menu
-[Releases](https://github.com/NueGy/NgLib/releases) _Liste des versions_
+### The project is based on two mains libraries.
 
-[Nuget](https://www.nuget.org/packages/Nglib) _Disponible sur Nuget_
+- **Nglib.dll**  Generic Tools,Abstractions, small library for a publication with Blazor ([Nuget](https://www.nuget.org/packages/Nglib))
+
+- **Nglib.Core.dll**  Tools, library for backends applications ([Nuget](https://www.nuget.org/packages/Nglib.core))
 
 
-# Documentation COMPONENTS/API
+
+# Documentation COMPONENTS 
+Documentation for Api/Class/Namespace (Only mains components)
 
 ### APP
-* [CONSOLE](https://github.com/NueGy/NgLib/wiki/Components_app_console) _Manipulation de la console_
-* [ENV](https://github.com/NueGy/NgLib/wiki/Components_app_env) _Configuration Manager_
-* [LOG](https://github.com/NueGy/NgLib/wiki/Components_app_log) _Gestion des logs_
-* [PROCESS](https://github.com/NueGy/NgLib/wiki/Components_app_process) _Gestion exécutable_
-* [CODE](https://github.com/NueGy/NgLib/wiki/Components_code) _reflection, Compilation_
+* **CODE** Tools for reflection, Compilation
+* **DIAG/PROCESS**   _Application exe/console Tools_
  
 
 ### DATA
-* [ACCESSORS](https://github.com/NueGy/NgLib/wiki/Components_data_accessors) _Interface générique_
-* [CONNECTOR](https://github.com/NueGy/NgLib/wiki/Components_data_connector) _Manipulation DataBase ADO.Net_
-* [DATAPO](https://github.com/NueGy/NgLib/wiki/Components_data_datapo) _Manipulation d'objets ADO.Net (DataRow/DataTable)_
-* [PARAMVALUES](https://github.com/NueGy/NgLib/wiki/Components_data_paramvalues) _Dictionnaire de données_
-* [DATASET](https://github.com/NueGy/NgLib/wiki/Components_data_dataset) _Manipulation DataSet ADO.Net_
-* [COLLECTION](https://github.com/NueGy/NgLib/wiki/Components_data_collection) _Manipulation de Collections/Listes_
+* [ACCESSORS](https://github.com/NueGy/NgLib/wiki/Components_data_accessors) Interface for object manipulation GetString(), GetInt(), GetDateTime(), GetEnum(), ...
+* [CONNECTOR](https://github.com/NueGy/NgLib/wiki/Components_data_connector) This is an extension of ADO.NET/DbConnection functionality to launch SQL queries with a minimum of code. (Nglib.Core)
+
+* [DATAPO](https://github.com/NueGy/NgLib/wiki/Components_data_datapo) Allows you to manipulate database objects (ADO.NET DataTable/DataRow). Providers for common persistence operations with the database. (Nglib.Core)
+* [KEYVALUES](https://github.com/NueGy/NgLib/wiki/Components_data_paramvalues) Serializable data dictionary in Json format 
+* [COLLECTIONS](https://github.com/NueGy/NgLib/wiki/Components_data_collections) Extensions and tools to manipulate collections
 
 ### FORMAT
-* ...
+* **NumberTools,DateTools,ObjectbaseTools,StringTools,...** Additional manipulation tools
+* [KeyTools](https://github.com/NueGy/NgLib/wiki/Components_format_keytools) Generate/Parse Nglib Custom ID (Nglib.Core)
 
-### MODELS
-* ...
 ###  SECURITY
-* [CRYPTOTOOLS](https://github.com/NueGy/NgLib/wiki/Components_security_cryptotools) _Hash et Cryptage AES_
+* [CRYPTO](https://github.com/NueGy/NgLib/wiki/Components_security_crypto) Hash/AES & Cryptography Tools  (Nglib.Core)
